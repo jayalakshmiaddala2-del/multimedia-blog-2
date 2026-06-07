@@ -1,0 +1,40 @@
+#Jaya {
+  background-color: palegreen;
+  border: 30;
+  color: aliceblue;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  width: 285px;
+}
+h1 {
+  background-color: aqua;
+  border: 30;
+  color: red;
+  border-radius: 50px;
+  text-align: center;
+}
+h2 {
+  background-color: yellow;
+  border: 30;
+  color: brown;
+  border-radius: 50px;
+  padding-left: 20px;
+}
+#movieb {
+  border: 3px solid blue;
+  border-radius: 25px;
+  width: 650px;
+  padding-left: 10px;
+}
+#moviec {
+  border: 3px solid blue;
+  border-radius: 25px;
+  width: 450px;
+  padding-left: 10px;
+}
+p {
+  color: red;
+  background-color: chartreuse;
+  border: 2px solid black;
+}
